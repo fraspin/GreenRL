@@ -23,8 +23,8 @@ FRAME_SIZE: 768000  # bits
 JOB_TERAFLOPS: 0.44
 
 ### Network parameters
-MAX_DATARATE: 240000000 # bps -- maximum data rate for a user
-MIN_DATARATE: 80000000 # bps  -- minimum data rate for a user
+MAX_DATARATE: 210000000 # bps -- maximum data rate for a user
+MIN_DATARATE: 70000000 # bps  -- minimum data rate for a user
 FIBER_DATARATE: 200000000
 
 # Power-computation model parameters

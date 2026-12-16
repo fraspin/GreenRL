@@ -172,3 +172,6 @@ If you find this code useful in your research, please cite our paper:
   keywords={Renewable energy sources;Energy;Modeling;Algorithms;Renewable energy;Timing;Augmented reality;Carbon footprint;Green energy;Joining processes;Carbon footprint;deep reinforcement learning;edge computing;green computing;green energy;mobile augmented reality},
   doi={10.1109/OJCOMS.2026.3750694}}
 ```
+
+## License
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
